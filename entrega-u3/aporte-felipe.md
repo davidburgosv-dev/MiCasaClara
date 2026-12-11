@@ -1,4 +1,0 @@
-# Aporte documentado — Felipe Farías
-Evaluación heurística individual: cuatro criterios sin problema, seis con problema y siete registros de hallazgos. Reportó la barrera de edición (S3), observaciones sobre filtros, borrado, confirmación de descarga y ayuda. Las discrepancias con la matriz consensuada se conservan; no se modifica automáticamente el consenso previo.
-Candidatos nuevos N-01 (confirmación tras eliminar) y N-02 (acceso directo a nuevo registro desde lista con observaciones), ambos S1 individual. Pendiente decisión del grupo.
-Se adjunta V2 existente para revisar y publicar como material compartido. No se atribuye su programación a Felipe; su contribución comprobada es la evaluación. Antes de subir, revisar y confirmar el archivo; si realiza modificaciones, registrar solo las efectivamente realizadas.
