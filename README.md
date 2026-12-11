@@ -1,6 +1,6 @@
 # MiCasa Clara
 
-**Universidad Mayor — Interacción Humano Computador — Evaluación sumativa, Unidad 2**
+**Universidad Mayor — Interacción Humano Computador — Evaluaciones sumativas, Unidades 2 y 3**
 
 **Integrantes:** David Burgos Vargas, Felipe Farías y Pablo González.
 
@@ -27,7 +27,7 @@ La metáfora de interfaz es una **ficha de inspección guiada por habitaciones**
 
 ## Arquitectura de información y flujo de usuario
 
-La organización de contenidos, las etiquetas principales y el recorrido para registrar y consultar observaciones están documentados en detalle en [`docs/Arquitectura_Informacion_y_Flujo.md`](docs/Arquitectura_Informacion_y_Flujo.md), que incluye el mapa de contenidos, el inventario de etiquetas, los flujos de registro y consulta, y una revisión de la claridad de las pantallas, los botones y los pasos con sus oportunidades de mejora. La estructura es poco profunda, con tres secciones principales, Inicio, Mis registros y Ayuda, y un asistente de cuatro pasos que mantiene a la persona a uno o dos toques de su objetivo.
+La organización de contenidos, las etiquetas principales y el recorrido para registrar y consultar observaciones están documentados en detalle en [`Arquitectura_Informacion_y_Flujo.md`](Arquitectura_Informacion_y_Flujo.md), que incluye el mapa de contenidos, el inventario de etiquetas, los flujos de registro y consulta, y una revisión de la claridad de las pantallas, los botones y los pasos con sus oportunidades de mejora. La estructura es poco profunda, con tres secciones principales, Inicio, Mis registros y Ayuda, y un asistente de cuatro pasos que mantiene a la persona a uno o dos toques de su objetivo.
 
 ## Ejecución del prototipo
 
@@ -65,19 +65,32 @@ Se efectuó una comprobación técnica automatizada del flujo en Chromium con da
 
 El repositorio conserva los documentos del proyecto y permite consultar las versiones del trabajo.
 
+## Unidad 3: evaluación e iteración
+
+La Unidad 3 evalúa este prototipo (V1, commit `e4edb54`) y propone su iteración a partir de evidencia: evaluación heurística con las diez heurísticas de Nielsen (12 hallazgos consolidados), prueba con cinco personas usuarias, métricas de desempeño y actitud, verificación de accesibilidad (teclado, contraste y ampliación de texto), análisis, matriz de priorización severidad × frecuencia y rediseño.
+
+- Índice y trazabilidad: [`unidad-3/entrega-u3/README.md`](unidad-3/entrega-u3/README.md)
+- Prototipo original (sin cambios): [`MiCasaClara.html`](MiCasaClara.html)
+- Prototipo iterado V2: [`unidad-3/entrega-u3/rediseno/MiCasaClara-v2.html`](unidad-3/entrega-u3/rediseno/MiCasaClara-v2.html)
+- Resultados principales: 15 de 20 intentos exitosos sin ayuda (75 %); T01–T03 con 100 % y T04 (corregir una observación guardada) con 0 %, porque V1 no permite editar. SUS promedio 88/100 (referencia ≈ 68). Hallazgo prioritario H-01 (edición ausente, S3, 5/5 usuarios), seguido de H-03 (barra inferior con texto ampliado) y H-02 (datos dañados sin aviso).
+- Aportes: cada integrante publicó su parte desde su propia cuenta (ver historial de commits y `aporte-*.md`). Las capturas de participantes y los cuestionarios originales no se publican.
+
 ## Archivos del proyecto
 
 | Archivo | Contenido |
 |---|---|
-| `Trabajo_1_ Imteracción-humano_computador.docx` | Informe académico, nueve apartados exigidos, comparación de alternativas, análisis y anexos. |
-| `MiCasaClara.html` | Prototipo interactivo ejecutable para dispositivos móviles. |
+| [`Trabajo_1_ Interacción-humano_computador.docx`](<Trabajo_1_ Interacción-humano_computador.docx>) | Informe académico, nueve apartados exigidos, comparación de alternativas, análisis y anexos. |
+| [`MiCasaClara.html`](MiCasaClara.html) | Prototipo interactivo de la Unidad 2 (versión base evaluada en la Unidad 3, commit `e4edb54`). |
+| [`unidad-3/entrega-u3/`](unidad-3/entrega-u3/README.md) | Evaluación integral de la Unidad 3: planificación, heurística, pruebas con usuarios, métricas, accesibilidad, análisis, priorización y rediseño. |
+| `proceso/`, `pruebas/` | Revisión del issue #1, pruebas técnicas y capturas de la Unidad 2. |
 | `README.md` | Descripción, ejecución, alcance y documentación técnica. |
 | `Resumen_MiCasa_Clara.md` | Síntesis y matriz de trazabilidad de la rúbrica. |
-| `docs/Arquitectura_Informacion_y_Flujo.md` | Mapa de contenidos, etiquetas, flujo de usuario y revisión de claridad (apartado 6). |
+| [`Arquitectura_Informacion_y_Flujo.md`](Arquitectura_Informacion_y_Flujo.md) | Mapa de contenidos, etiquetas, flujo de usuario y revisión de claridad (apartado 6). |
 
 ## Referencias
 
-- Universidad Mayor. (2026). *Ficha de actividad: Interacción Humano Computador, Unidad 2* [material de asignatura].
-- World Wide Web Consortium. (2023). *Web Content Accessibility Guidelines (WCAG) 2.2*. https://www.w3.org/TR/WCAG22/
-- Nielsen, J. (1994). *10 usability heuristics for user interface design*. Nielsen Norman Group. https://www.nngroup.com/articles/ten-usability-heuristics/
-
+- Moran, K., y Gordon, K. (2023, 25 de junio). *How to conduct a heuristic evaluation*. Nielsen Norman Group. https://www.nngroup.com/articles/how-to-conduct-a-heuristic-evaluation/
+- Nielsen, J. (1994, 24 de abril; revisado el 30 de enero de 2024). *10 usability heuristics for user interface design*. Nielsen Norman Group. https://www.nngroup.com/articles/ten-usability-heuristics/
+- Universidad Mayor. (2026a). *Ficha de actividad: Interacción Humano Computador, Unidad 2* [Material de asignatura].
+- Universidad Mayor. (2026b). *Ficha de actividad: Interacción Humano Computador, Unidad 3* [Material de asignatura].
+- World Wide Web Consortium. (2024). *Web Content Accessibility Guidelines (WCAG) 2.2* [Recomendación W3C, 12 de diciembre de 2024]. https://www.w3.org/TR/WCAG22/

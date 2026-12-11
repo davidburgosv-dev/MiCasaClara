@@ -1,0 +1,13 @@
+Orden propuesto,ID,Hallazgo,Severidad,Frecuencia,P,Prioridad
+1,H-01,No permite editar una observación guardada,3,1,3,Alta
+2,H-03,Barra inferior tapa acciones con texto ampliado,3,ND,ND,Alta-ND
+3,H-02,Lectura dañada silenciosa y sobreescritura,3,ND,ND,Alta-ND
+4,H-05,Etiqueta JSON sin explicación cotidiana,2,ND,ND,Media-ND
+5,H-06,Sin búsqueda ni filtro de habitación,2,ND,ND,Media-ND
+6,H-07,Borrado irreversible sin deshacer,2,ND,ND,Media-ND
+7,H-08,Sin acción explícita para retirar foto al volver al paso,2,ND,ND,Media-ND
+8,H-09,Exportación sin respuesta visible de la aplicación,1,ND,ND,Baja-ND
+9,H-10,No explica cómo conservar una copia,1,ND,ND,Baja-ND
+10,H-11,Terminología problema/registro/observación inconsistente,1,ND,ND,Baja-ND
+11,H-12,Control deshabilitado sin explicación ni estilo diferenciado,1,ND,ND,Baja-ND
+12,H-04,No existe corrección directa desde resumen,2,0.2,0.4,Baja

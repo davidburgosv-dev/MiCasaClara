@@ -1,0 +1,74 @@
+[
+  {
+    "id": "V1-01",
+    "desc": "Validación habitación y foco",
+    "estado": "APROBADO",
+    "detalle": "Aserción ejecutada en DOM/almacenamiento simulados"
+  },
+  {
+    "id": "V1-02",
+    "desc": "Validación campos vacíos y foco",
+    "estado": "APROBADO",
+    "detalle": "Aserción ejecutada en DOM/almacenamiento simulados"
+  },
+  {
+    "id": "V1-03",
+    "desc": "Retroceso guarda lo escrito",
+    "estado": "APROBADO",
+    "detalle": "Aserción ejecutada en DOM/almacenamiento simulados"
+  },
+  {
+    "id": "V1-04",
+    "desc": "Guardar y preservar esquema",
+    "estado": "APROBADO",
+    "detalle": "Aserción ejecutada en DOM/almacenamiento simulados"
+  },
+  {
+    "id": "V1-05",
+    "desc": "Lectura de registro persistido",
+    "estado": "APROBADO",
+    "detalle": "Aserción ejecutada en DOM/almacenamiento simulados"
+  },
+  {
+    "id": "V1-06",
+    "desc": "Foto opcional: seleccionar y vaciar evento",
+    "estado": "APROBADO",
+    "detalle": "Aserción ejecutada en DOM/almacenamiento simulados"
+  },
+  {
+    "id": "V1-07",
+    "desc": "Cancelar salida protege borrador",
+    "estado": "APROBADO",
+    "detalle": "Aserción ejecutada en DOM/almacenamiento simulados"
+  },
+  {
+    "id": "V1-08",
+    "desc": "Fallo escritura conserva formulario",
+    "estado": "APROBADO",
+    "detalle": "Aserción ejecutada en DOM/almacenamiento simulados"
+  },
+  {
+    "id": "V1-09",
+    "desc": "Cancelar y confirmar eliminación",
+    "estado": "APROBADO",
+    "detalle": "Aserción ejecutada en DOM/almacenamiento simulados"
+  },
+  {
+    "id": "V1-10",
+    "desc": "Exportación genera nombre de archivo",
+    "estado": "APROBADO",
+    "detalle": "Aserción ejecutada en DOM/almacenamiento simulados"
+  },
+  {
+    "id": "V1-11",
+    "desc": "Datos dañados conservados antes de escribir",
+    "estado": "FALLIDO",
+    "detalle": "Dato original no respaldado"
+  },
+  {
+    "id": "V1-12",
+    "desc": "Edición conserva id y fecha y no duplica",
+    "estado": "FALLIDO",
+    "detalle": "startEdit is not defined"
+  }
+]

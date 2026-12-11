@@ -1,0 +1,74 @@
+[
+  {
+    "id": "V2-01",
+    "desc": "Validación habitación y foco",
+    "estado": "APROBADO",
+    "detalle": "Aserción ejecutada en DOM/almacenamiento simulados"
+  },
+  {
+    "id": "V2-02",
+    "desc": "Validación campos vacíos y foco",
+    "estado": "APROBADO",
+    "detalle": "Aserción ejecutada en DOM/almacenamiento simulados"
+  },
+  {
+    "id": "V2-03",
+    "desc": "Retroceso guarda lo escrito",
+    "estado": "APROBADO",
+    "detalle": "Aserción ejecutada en DOM/almacenamiento simulados"
+  },
+  {
+    "id": "V2-04",
+    "desc": "Guardar y preservar esquema",
+    "estado": "APROBADO",
+    "detalle": "Aserción ejecutada en DOM/almacenamiento simulados"
+  },
+  {
+    "id": "V2-05",
+    "desc": "Lectura de registro persistido",
+    "estado": "APROBADO",
+    "detalle": "Aserción ejecutada en DOM/almacenamiento simulados"
+  },
+  {
+    "id": "V2-06",
+    "desc": "Foto opcional: seleccionar y vaciar evento",
+    "estado": "APROBADO",
+    "detalle": "Aserción ejecutada en DOM/almacenamiento simulados"
+  },
+  {
+    "id": "V2-07",
+    "desc": "Cancelar salida protege borrador",
+    "estado": "APROBADO",
+    "detalle": "Aserción ejecutada en DOM/almacenamiento simulados"
+  },
+  {
+    "id": "V2-08",
+    "desc": "Fallo escritura conserva formulario",
+    "estado": "APROBADO",
+    "detalle": "Aserción ejecutada en DOM/almacenamiento simulados"
+  },
+  {
+    "id": "V2-09",
+    "desc": "Cancelar y confirmar eliminación",
+    "estado": "APROBADO",
+    "detalle": "Aserción ejecutada en DOM/almacenamiento simulados"
+  },
+  {
+    "id": "V2-10",
+    "desc": "Exportación genera nombre de archivo",
+    "estado": "APROBADO",
+    "detalle": "Aserción ejecutada en DOM/almacenamiento simulados"
+  },
+  {
+    "id": "V2-11",
+    "desc": "Datos dañados conservados antes de escribir",
+    "estado": "APROBADO",
+    "detalle": "Aserción ejecutada en DOM/almacenamiento simulados"
+  },
+  {
+    "id": "V2-12",
+    "desc": "Edición conserva id y fecha y no duplica",
+    "estado": "APROBADO",
+    "detalle": "Aserción ejecutada en DOM/almacenamiento simulados"
+  }
+]
